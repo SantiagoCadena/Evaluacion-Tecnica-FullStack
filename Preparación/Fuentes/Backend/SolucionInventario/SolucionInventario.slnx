@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ApiProductos/ApiProductos.csproj" />
+  <Project Path="ApiTransacciones/ApiTransacciones.csproj" />
+  <Project Path="ModelosCompartidos/ModelosCompartidos.csproj" />
+</Solution>
